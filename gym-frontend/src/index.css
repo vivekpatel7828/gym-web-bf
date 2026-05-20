@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Agar purana wala kaam nahi kar raha toh ye try karo, v4 mein ye chalta hai */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth; /* Taaki navbar links se smooth scroll ho */
+}
